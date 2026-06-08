@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description"
+    content="Portfolio showcasing my skills in WebGL and Frontend Engineering through a collection of personal and professional projects.">
+  <title>Portfolio | Creative Developer</title>
+
+  <meta property="og:title" content="Portfolio | Creative Developer">
+  <meta property="og:description"
+    content="Portfolio showcasing my skills in WebGL and Frontend Engineering through a collection of personal and professional projects.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Portfolio | Creative Developer">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" as="style"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap">
+  </noscript>
+
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen" class="loading-screen">
+    <div class="loading-screen__container">
+      <div class="loading-screen__container__loader-wrapper">
+        <span
+          class="loading-screen__container__loader-wrapper__circle loading-screen__container__loader-wrapper__circle--1"></span>
+        <span
+          class="loading-screen__container__loader-wrapper__circle loading-screen__container__loader-wrapper__circle--2"></span>
+      </div>
+      <p id="loading-text">Nguyen Huu Dat Portfolio</p>
+    </div>
+  </div>
+
+  <!-- TOP NAVIGATION -->
+  <header class="layout-panel layout-panel--top" role="banner">
+    <nav class="c-large layout-panel__container" aria-label="Main navigation">
+      <div class="layout-panel__container__left">
+        <h1 class="layout-panel__title">
+          <a class="underline" href="index.html"><span class="hide-mobile">Creative </span>Portfolio</a>
+        </h1>
+      </div>
+      <div class="layout-panel__container__right">
+        <div class="layout-panel__items-box">
+          <a data-home-btn href="index.html" class="home-btn">
+            <span class="collapse"><span class="collapse__container collapse__container--active"><span
+                  class="underline">Home</span></span></span>
+          </a>
+        </div>
+        <div class="layout-panel__items-box m-left">
+          <button class="about-btn" data-about-btn aria-expanded="false">
+            <span class="about-btn__wrapper">
+              <span class="underline about-btn__label-default">About</span>
+              <span class="underline about-btn__label-close">Close</span>
+            </span>
+          </button>
+        </div>
+        <div class="layout-panel__items-box">
+          <a class="underline m-left hide-mobile" href="mailto:hello@portfolio.dev">hello@portfolio.dev</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- TRANSITION INDICATOR -->
+  <div data-transition-indicator>
+    <div></div>
+  </div>
+
+  <!-- WEBGL CANVAS -->
+  <canvas id="webgl-canvas"></canvas>
+
+  <!-- PROJECT TITLES (HTML overlay positioned by JS) -->
+  <div id="project-titles-container"></div>
+
+
+
+
+
+  <!-- ABOUT ME SECTION -->
+  <section data-about-me-section class="about-me about-me--hidden" aria-hidden="true">
+    <canvas id="particles-canvas" class="particles-bg"></canvas>
+    <div class="c-medium about-me__container" style="position: relative; z-index: 1;">
+      <button class="about-me__home-btn" onclick="document.querySelector('[data-about-btn]').click()">← Back to
+        Home</button>
+      <div class="about-me__profile">
+        <img src="media/images/z7915469823429_74b96dd287cb836d98c0997e5308e2b7.jpg" alt="Profile Picture"
+          class="about-me__profile-img" />
+        <div>
+          <h2
+            style="color: #fff; font-size: 28px; font-weight: 300; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 1px;">
+            Game Developer</h2>
+          <p style="color: rgba(255,255,255,0.6); font-size: 14px;">Software Engineer</p>
+        </div>
+      </div>
+
+      <p class="about-me__container__description">
+        Hi! I'm a Nguyen Huu Dat. I'm <strong>Unity Developer and Noob Artist</strong>. I'm proficient with Unity,
+        C#,C++ and Algorithm, specializing in game development and
+        interactive experiences.
+      </p>
+      <p class="about-me__container__description about-me__container__description--margin-top">
+        If you would like to work on something great together, please feel free to contact me via email or through my
+        social media profiles listed below.
+      </p>
+      <p class="about-me__container__extra-info">
+        This website is a selected collection of personal and professional projects. It was hand crafted from scratch
+        including custom animations and interactive 3D effects powered by Three.js.
+      </p>
+
+      <div class="about-me__skills-awards">
+        <div class="about-me__column">
+          <h3 class="about-me__heading">My Skills</h3>
+          <ul class="about-me__list">
+            <li>C++</li>
+            <li>C#</li>
+            <li>Game Development</li>
+            <li>Algorithm</li>
+            <li>Unity</li>
+            <li>OOP</li>
+            <li>TCP/IP and Networking</li>
+            <li>Simple Drawing</li>
+          </ul>
+        </div>
+        <div class="about-me__column">
+          <h3 class="about-me__heading">Awards</h3>
+          <ul class="about-me__list">
+            <li>Second Prize, Vietnam Olympiad in Informatics for Students 2024</li>
+            <li>Third Prize, Vietnam Olympiad in Informatics for Students (OLP) 2024 – Algebra</li>
+            <li>TOP 4 Hanoi University of Architecture GameJam 2026</li>
+            <li>First Prize, Scientific Research Competition, Hanoi University of Architecture 2026</li>
+            <li>More than 800 problems solved on codeforces, 100+ problems on LeetCode</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="about-me__container__extra-info">
+        <strong>Designed and developed in 2025.</strong>
+      </p>
+      <address class="about-me__container__address">
+        <a class="about-me__container__address__link" href="https://codeforces.com/profile/datqg0"
+          rel="noopener noreferrer" target="_blank">
+          <span class="underline">Codeforces ↗</span>
+        </a>
+        <a class="about-me__container__address__link" href="https://www.instagram.com/datqg0" rel="noopener noreferrer"
+          target="_blank">
+          <span class="underline">Instagram ↗</span>
+        </a>
+        <a class="about-me__container__address__link"
+          href="https://www.linkedin.com/in/h%E1%BB%AFu-%C4%91%E1%BA%A1t-nguy%E1%BB%85n-864419246/"
+          rel="noopener noreferrer" target="_blank">
+          <span class="underline">LinkedIn ↗</span>
+        </a>
+        <a class="about-me__container__address__link" href="https://github.com/datqg0" rel="noopener noreferrer"
+          target="_blank">
+          <span class="underline">GitHub ↗</span>
+        </a>
+        <a class="about-me__container__address__link" href="https://oj.vnoi.info/user/Datqg" rel="noopener noreferrer"
+          target="_blank">
+          <span class="underline">VNOI ↗</span>
+        </a>
+        <a class="about-me__container__address__link" href="https://datqg0.itch.io/" rel="noopener noreferrer"
+          target="_blank">
+          <span class="underline">Itch.io ↗</span>
+        </a>
+        <a class="about-me__container__address__link" href="https://www.deviantart.com/datqg" rel="noopener noreferrer"
+          target="_blank">
+          <span class="underline">DeviantArt ↗</span>
+        </a>
+      </address>
+    </div>
+  </section>
+
+  <!-- VIEW MODE TOGGLE -->
+  <div class="state-control-container">
+    <div class="state-control-wrapper">
+      <span class="state-control-button__bubble"></span>
+      <button data-state-btn data-pos-state="list" class="state-control-button" aria-pressed="true">List</button>
+      <button data-state-btn data-pos-state="stack" class="state-control-button" aria-pressed="false">Stack</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="layout-panel layout-panel--bottom">
+    <div class="c-large layout-panel__container align-end">
+      <div class="layout-panel__container__left">
+        <div id="stack-case-title" class="stack-title-container stack-title-container--hidden" aria-live="polite">
+          <div class="stack-title-container__wrapper">
+            <p id="stack-case-number" class="stack-title-container__wrapper__label">2024</p>
+          </div>
+          <div class="stack-title-container__wrapper">
+            <p id="stack-case-name" class="stack-title-container__wrapper__title">Project Name</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

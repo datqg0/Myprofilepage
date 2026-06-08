@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Detail | Creative Developer</title>
+  <meta name="title" content="Project Detail | Creative Developer">
+  <meta name="description" content="An interactive WebGL experience featuring custom shaders, particle systems, and real-time 3D rendering.">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="">
+  <meta property="og:title" content="Project Detail | Creative Developer">
+  <meta property="og:description" content="An interactive WebGL experience featuring custom shaders, particle systems, and real-time 3D rendering.">
+  <meta property="og:image" content="">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="">
+  <meta property="twitter:title" content="Project Detail | Creative Developer">
+  <meta property="twitter:description" content="An interactive WebGL experience featuring custom shaders, particle systems, and real-time 3D rendering.">
+  <meta property="twitter:image" content="">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap"></noscript>
+  
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body class="page-detail">
+  <!-- TOP NAVIGATION -->
+  <header class="layout-panel layout-panel--top" role="banner" style="z-index: 50;">
+    <nav class="c-large layout-panel__container" aria-label="Main navigation">
+      <div class="layout-panel__container__left">
+        <h1 class="layout-panel__title">
+          <a class="underline" href="index.html">← Back<span class="hide-mobile"> to Portfolio</span></a>
+        </h1>
+      </div>
+      <div class="layout-panel__container__right">
+        <div class="layout-panel__items-box">
+          <a href="index.html" class="home-btn" style="text-transform: uppercase;">
+            <span class="underline">Home</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- PARTICLE BACKGROUND -->
+  <canvas id="particles-canvas" class="particles-bg"></canvas>
+
+  <!-- PROJECT DETAIL CONTAINER -->
+  <div class="project-detail" style="opacity: 1; pointer-events: auto; display: flex; position: relative; background: transparent; z-index: 1;">
+    <div class="project-detail__content" style="transform: translateY(0); opacity: 1; margin-top: 80px;">
+      <p class="project-detail__number" id="detail-number">Project 01</p>
+      <h2 class="project-detail__title" id="detail-title">Project Name</h2>
+      <figure class="project-detail__figure" id="detail-figure">
+        <img class="project-detail__image" id="detail-image" src="" alt="" />
+        <video class="project-detail__video" id="detail-video" controls style="display: none; width: 100%; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);"></video>
+        <iframe class="project-detail__iframe" id="detail-iframe" style="display: none; width: 100%; aspect-ratio: 16/9; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); border: none;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </figure>
+      
+      <div class="project-detail__info">
+        <div class="project-detail__description" id="detail-description">
+          <p>An interactive WebGL experience featuring custom shaders, particle systems, and real-time 3D rendering.</p>
+        </div>
+        <div class="project-detail__actions">
+          <a href="#" class="project-detail__btn" id="btn-live" style="display: none;">View Live ↗</a>
+          <a href="#" class="project-detail__btn project-detail__btn--secondary" id="btn-source" style="display: none;">Source Code ↗</a>
+        </div>
+      </div>
+
+      <!-- GALLERY SECTION -->
+      <div class="project-detail__gallery" id="detail-gallery" style="display: none; margin-top: 60px;">
+        <h3 style="color: rgba(255,255,255,0.8); font-size: 14px; text-transform: uppercase; margin-bottom: 24px; letter-spacing: 1px;">Gallery</h3>
+        <div class="project-detail__gallery-grid" id="detail-gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 24px;">
+          <!-- Images injected here -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/particles.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>
